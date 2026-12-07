@@ -1,0 +1,22 @@
+Illustration prompts, Antigravity article (style: viral harness-article metaphor illustration, Osmani pattern, Antigravity palette).
+Generated 2026-12-07 (see PROVENANCE.txt). Model: google/gemini-nano-banana-2.1 via OpenRouter (same as previous covers), 16:9, 2K.
+Labels in pt-BR are overlaid afterwards in SVG (Google Sans Flex); the generated images carry NO text.
+
+Shared style block:
+Editorial technical illustration, clean confident ink line art with flat colour fills, like a high-quality engineering explainer illustration. Pure white background (#FFFFFF) with a few tiny scattered blue dots as texture near the edges. Ink lines in near-black (#121317). Fills limited to: Google blue (#3186FF) as the single strong accent, a pale blue (#E8F0FE), light grays (#F1F3F4, #C4C7CC). No other colours: no orange, no terracotta, no cream or beige paper, no gradients, no glow, no 3D render, no photorealism. Absolutely no text, letters, numbers, labels, logos or signage anywhere. No religious imagery. Generous empty white margins on all sides, with clear open space beside each main element for labels to be added later. Wide 16:9.
+
+COVER, option A — "The construction site" (metaphor from the video):
+A cutaway of a modern building under construction, seen from the side. On the left, on a raised platform, a single engineer figure stands at a drafting table with an unrolled blueprint (blue). A thin blue line runs from the blueprint down to one small crew of two workers laying blocks on the lower left floor. On the right half, the same blueprint fans out into four parallel floors being built at the same time, each with its own small crew of workers; on each pair of floors, an inspector figure holds a clipboard and a magnifying glass, and one block on one floor is marked with a blue check-ring being sent back. A long bulletin board runs along the ground floor, connected to every crew by thin lines.
+
+COVER, option B — "The kitchen pass" (metaphor from the article opening):
+A professional restaurant kitchen seen from above at a slight angle. On the left, a chef at the pass with a recipe card (blue) tastes one plate. On the right, four cooking stations work in parallel, each with a cook; between the stations and the pass, two expediters inspect plates, and one plate is pushed back with a blue arrow. Clean, uncluttered, geometric.
+
+COVER, option C — "Control room" (most abstract, closest to the harness ring metaphor):
+A central round control console (pale blue) with one large blueprint screen, surrounded by a dashed ring. From the console, five identical small robotic arms on separate workbenches assemble modules in parallel; two inspection stations with articulated magnifying lenses check them; one module is pushed back along a blue return track. A long message board runs along the bottom.
+
+ILLUSTRATION (in-article, after the "Quando não usar o /swarm" section) — "Bridges and traffic jam":
+Split scene. Left: four independent parallel roads, each with one small vehicle moving freely to separate destinations, all arriving (works for swarm). Right: four vehicles forced onto one narrow single-lane bridge, queued and blocked, one waiting at the entrance (shared state / sequential dependency: do not use swarm). A single blue accent marks the flowing roads; the jammed side stays gray.
+
+Overlay labels (SVG, Google Sans Flex, uppercase callouts with dot + leader line, italic thesis line):
+Cover A: PLANEJADOR · EXECUTOR · AGENTES EM PARALELO · VERIFICADOR · BOARD. Thesis: "Quem pensa não precisa carregar tijolo. Quem verifica não precisa construir."
+Illustration: PARTES INDEPENDENTES / ESTADO COMPARTILHADO. Thesis: "Paralelismo só paga quando as partes não disputam a mesma ponte."

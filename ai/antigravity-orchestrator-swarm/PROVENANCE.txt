@@ -1,0 +1,4 @@
+Generated 2026-12-07 via OpenRouter MCP, model google/gemini-nano-banana-2.1, aspect 16:9, resolution 2K (2752x1536), JPEG.
+Prompts: ../illustration-prompts.txt (shared style block + subject per file). Costs: A $0.0580 (after one 429 retry, not billed), B $0.0624, C $0.0620, estradas $0.0629. Total ~ $0.245.
+cover-*.jpg in v3/ = center crop 2752x1156 resized to 2000x840 (dev.to 1000x420 @2x). Covers carry no text.
+07-quando-paralelismo-paga = ilustra-estradas.jpg + SVG overlay (overlay.py, Google Sans Flex, OFL).
