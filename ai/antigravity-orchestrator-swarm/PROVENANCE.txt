@@ -2,3 +2,5 @@ Generated 2026-12-07 via OpenRouter MCP, model google/gemini-nano-banana-2.1, as
 Prompts: ../illustration-prompts.txt (shared style block + subject per file). Costs: A $0.0580 (after one 429 retry, not billed), B $0.0624, C $0.0620, estradas $0.0629. Total ~ $0.245.
 cover-*.jpg in v3/ = center crop 2752x1156 resized to 2000x840 (dev.to 1000x420 @2x). Covers carry no text.
 07-quando-paralelismo-paga = ilustra-estradas.jpg + SVG overlay (overlay.py, Google Sans Flex, OFL).
+
+cover-orbita.jpg (chosen cover, 2026-12-07): google/gemini-nano-banana-2.1 via OpenRouter, image-to-image with two of the author's earlier dev.to covers as style references, 21:9 at 2K, centre-cropped to 2.38:1 and resized to 2000x840. Prompt: AI agents in zero gravity, coordinator robot conducting parallel agents, planner and executor chips. No text or logos.
